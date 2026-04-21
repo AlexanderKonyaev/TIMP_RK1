@@ -1,0 +1,31 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Build type: Release
+-- Configuring done (3.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/killer/rk1_temp/rest_rpc/build
+[ 12%] Building CXX object tests/CMakeFiles/test_rest_rpc.dir/test_rest_rpc.cpp.o
+[ 25%] Linking CXX executable test_rest_rpc
+[ 25%] Built target test_rest_rpc
+[ 37%] Building CXX object tests/CMakeFiles/bench.dir/bench.cpp.o
+[ 50%] Linking CXX executable bench
+[ 50%] Built target bench
+[ 62%] Building CXX object examples/CMakeFiles/server.dir/server.cpp.o
+[ 75%] Linking CXX executable server
+[ 75%] Built target server
+[ 87%] Building CXX object examples/CMakeFiles/client.dir/client.cpp.o
+[100%] Linking CXX executable client
+[100%] Built target client
