@@ -1,0 +1,4 @@
+build/examples/client
+build/examples/server
+build/tests/bench
+build/tests/test_rest_rpc
